@@ -32,46 +32,7 @@ A modern, high-end, full-stack web application designed for a professional **Pho
 
 ---
 
-## 🚀 How to Run the Project
 
-### Prerequisites
-- Node.js (v18 or higher) installed on your system.
-
-### Quick Start (Single Command)
-1. Open your terminal in the project directory (`C:\Users\raghu\.gemini\antigravity\scratch\lenscraft-studio`).
-2. Install dependencies for root, backend, and frontend:
-   ```bash
-   npm run install-all
-   ```
-3. Launch both the backend API server and frontend React app concurrently:
-   ```bash
-   npm start
-   ```
-4. Open your browser and navigate to:
-   - **Frontend App**: `http://localhost:3000`
-   - **Backend API Health Check**: `http://localhost:5000/api/health`
-
----
-
-## 🎓 Guide for Freshers: How to Explain This Project in Interviews / Viva
-
-When presenting this project to an interviewer or professor, follow this structured walkthrough:
-
-### 1. Project Overview & Motivation
-> *"I built LensCraft Studios, a full-stack web platform for photography and videography businesses. The application provides a luxury, interactive client experience while providing studio managers with an administrative dashboard to track shoot bookings and revenue."*
-
-### 2. Tech Stack Selection Rationale
-- **Frontend (React + Vite + Vanilla CSS)**: 
-  > *"I chose React for component reusability and fast state management. I created a custom Vanilla CSS design system using CSS variables and glassmorphism styling to deliver a premium, high-end feel without relying on heavy external CSS frameworks."*
-- **Backend (Node.js + Express.js + JSON Storage)**:
-  > *"For the backend, I implemented a lightweight Node.js Express REST API. I used asynchronous JSON file storage (`fs/promises`) so that data persists safely without requiring complex database engine configuration, making the codebase clean, modular, and easy to deploy."*
-
-### 3. Key Technical Highlights to Demonstrate
-1. **Interactive State Management**: Show the **Before/After Split Slider** (`src/components/BeforeAfterSlider.jsx`) and explain how mouse/touch coordinates dynamically adjust the CSS `clipPath: polygon()`.
-2. **Dynamic Price Calculation**: Show the **Quote Estimator** (`src/components/QuoteCalculator.jsx`) and explain how state updates calculate price based on hours, hourly rates, and selected add-on IDs.
-3. **Full-Stack REST Communication**: Submit a new booking via the **Booking Modal**, open `backend/data/bookings.json` to show the newly appended JSON record, then switch to the **Admin Portal** tab to show live status updates (`PATCH /api/bookings/:id`).
-
----
 
 ## 📁 Project Directory Structure
 
