@@ -1,0 +1,63 @@
+{
+  "packages": [
+    {
+      "id": "essential-photo",
+      "name": "Essential Traditional & Candid",
+      "tagline": "Perfect for engagement, haldi, & intimate ceremonies",
+      "price": 45000,
+      "category": "Photography",
+      "hours": 4,
+      "deliverables": ["200+ Edited High-Res Photos", "Online Private Gallery", "Print Rights"],
+      "features": [
+        "1 Senior Photographer",
+        "Color Grading & Retouching",
+        "7-Day Fast Digital Delivery",
+        "High-Resolution Download Drive"
+      ],
+      "popular": false
+    },
+    {
+      "id": "signature-combo",
+      "name": "Signature Photo & 4K Cinema",
+      "tagline": "Complete royal wedding coverage, invitation album & aerial drone film",
+      "price": 125000,
+      "category": "Combined",
+      "hours": 8,
+      "deliverables": ["500+ Edited Photos", "Digital Wedding Invitation Album Video", "4K Teaser Film (3-5 min)", "Full Ceremony Video", "Drone Aerial Highlights"],
+      "features": [
+        "2 Photographers & 2 Lead Videographers",
+        "3D Digital Wedding Invitation Reel",
+        "Full 4K UHD Video Recording",
+        "Licensed Traditional Score & Audio",
+        "Licensed Commercial Drone Pilot",
+        "Custom Wooden USB & Box Keepsake"
+      ],
+      "popular": true
+    },
+    {
+      "id": "cinematic-film",
+      "name": "Luxury Commercial & Event Film",
+      "tagline": "High-end brand advert, gala & music video production",
+      "price": 185000,
+      "category": "Videography",
+      "hours": 10,
+      "deliverables": ["4K Master Commercial Film", "Social Media Reels (9:16 & 16:9)", "RAW Footage Hard Drive"],
+      "features": [
+        "Director & Full Cinema Crew",
+        "RED / Sony FX Cinema Lineup",
+        "Professional Sound & Multi-Mic Setup",
+        "Studio Lighting Setup",
+        "Unlimited Edit Revisions"
+      ],
+      "popular": false
+    }
+  ],
+  "addOns": [
+    { "id": "e_invite_album", "name": "3D Digital Wedding Invitation Album Video", "price": 18000 },
+    { "id": "drone", "name": "4K Aerial Drone Coverage", "price": 15000 },
+    { "id": "second_shooter", "name": "Additional Photographer/Videographer", "price": 20000 },
+    { "id": "album", "name": "Custom Premium Leather Photo Album (40 Pages)", "price": 25000 },
+    { "id": "express_delivery", "name": "Express 48-Hour Rush Delivery", "price": 12000 },
+    { "id": "raw_files", "name": "Full Unedited RAW Storage Hard Drive", "price": 10000 }
+  ]
+}

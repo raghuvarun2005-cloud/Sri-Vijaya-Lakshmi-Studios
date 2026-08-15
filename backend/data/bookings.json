@@ -1,0 +1,32 @@
+[
+  {
+    "id": "SVL-8041",
+    "clientName": "Ananya & Vikram",
+    "email": "ananya.v@example.com",
+    "phone": "+91 98765 12345",
+    "eventType": "Wedding Photography & Video",
+    "eventDate": "2026-09-20",
+    "location": "Palace Grounds, Bengaluru",
+    "packageId": "signature-combo",
+    "packageName": "Signature Photo & 4K Cinema",
+    "estimatedPrice": 140000,
+    "status": "Confirmed",
+    "notes": "Outdoor sunset mandap ceremony followed by indoor grand hall reception.",
+    "createdAt": "2026-08-10T14:32:00Z"
+  },
+  {
+    "id": "SVL-8042",
+    "clientName": "Rajesh Kumar",
+    "email": "rajesh@srivijayagems.com",
+    "phone": "+91 99887 66554",
+    "eventType": "Commercial Film",
+    "eventDate": "2026-10-05",
+    "location": "Sri Vijaya Gems Showroom & Studio",
+    "packageId": "cinematic-film",
+    "packageName": "Luxury Commercial & Event Film",
+    "estimatedPrice": 195000,
+    "status": "Pending",
+    "notes": "Jewelry collection promo film for upcoming festive season launch.",
+    "createdAt": "2026-08-14T09:15:00Z"
+  }
+]

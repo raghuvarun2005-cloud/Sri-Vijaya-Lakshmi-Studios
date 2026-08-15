@@ -1,0 +1,14 @@
+{
+  "name": "lenscraft-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-Stack Photography and Videography Studio Application",
+  "scripts": {
+    "start": "npx concurrently \"node backend/server.js\" \"cd frontend && npm run dev\"",
+    "server": "node backend/server.js",
+    "client": "cd frontend && npm run dev"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

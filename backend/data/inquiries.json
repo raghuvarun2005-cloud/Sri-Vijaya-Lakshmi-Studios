@@ -1,0 +1,10 @@
+[
+  {
+    "id": "INQ-101",
+    "name": "Emily Watson",
+    "email": "emily.w@example.com",
+    "subject": "Destination Wedding Inquiry",
+    "message": "Hi LensCraft team! We are planning a destination wedding in Hawaii next spring. Do you travel for shoot locations and what are the travel fees?",
+    "createdAt": "2026-08-12T11:20:00Z"
+  }
+]
