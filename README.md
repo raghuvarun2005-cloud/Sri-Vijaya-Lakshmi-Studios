@@ -1,4 +1,4 @@
-# 📸 LensCraft Studios — Full-Stack Photography & Videography Platform
+# 📸 Sri Vijaya Lakshmi Studios — Photography & Videography Platform
 
 A modern, high-end, full-stack web application designed for a professional **Photography and Videography Studio**. Built with a **React + HTML5/CSS3** frontend (featuring a Dark Luxury glassmorphism design system) and a **Node.js + Express REST API** backend utilizing lightweight, fresher-friendly JSON file storage.
 
